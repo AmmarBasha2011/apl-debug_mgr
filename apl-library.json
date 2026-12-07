@@ -1,0 +1,20 @@
+{
+  "name": "debug_mgr",
+  "package": "debug-mgr",
+  "version": "1.0.0",
+  "title": "مكتبة debug_mgr — مكتبة debug_mgr للغة APL للغة APL",
+  "description": "مكتبة debug_mgr للغة APL. كلمات عربية للغة APL تلف حزمة debug_mgr.",
+  "entry": "debug_mgr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "debug-mgr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "debug_mgr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-debug_mgr"
+}
