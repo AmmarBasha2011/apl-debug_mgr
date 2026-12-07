@@ -2,7 +2,7 @@
   "name": "debug_mgr",
   "package": "debug-mgr",
   "version": "1.0.0",
-  "title": "مكتبة debug_mgr — مكتبة debug_mgr للغة APL للغة APL",
+  "title": "مكتبة debug_mgr للغة APL",
   "description": "مكتبة debug_mgr للغة APL. كلمات عربية للغة APL تلف حزمة debug_mgr.",
   "entry": "debug_mgr_funcs.py",
   "license": "PSF-2.0",
